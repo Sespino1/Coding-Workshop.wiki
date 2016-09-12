@@ -1,9 +1,12 @@
 Make a Facebook Profile Page!
 1.	Review the basics of HTML, CSS, and JavaScript! The PowerPoint slide should be enough information for them at this point, but if they have any questions, that’s where you come in.
-Goals
+
+
+**Goals**
 	* Learn the basics of web development and web design
         * Websites shouldn’t be complicated to use (no small fonts or harsh colors)
 	* Learn what web development is used for (mobile applications included)
+
 
 Tools
 Notepad++
