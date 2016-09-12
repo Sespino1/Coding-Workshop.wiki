@@ -33,7 +33,7 @@ Explain what a repository is (virtual storage). You won’t actually be using Gi
 This should contain a basic skeleton for the Facebook page. This is the basic template for the facebook profile page. The formatting will be weird because we still need to add pictures and user content, but we’ll fill this up soon enough.
 
 
-<HEAD></HEAD> (25 minutes)
+## <HEAD></HEAD>
 
 2. Change the title!
 
@@ -51,12 +51,12 @@ The line of code should look like this:
 <link rel=stylesheet” type=”text/css” href=”mystyle.css”> where mystyle.css is the name of the CSS file.
 This is how we tell our HTML file where our CSS file is at. Remember, CSS is how we add colors, format fonts and divs all in an organized fashion. Feel free to open the CSS file and play around with the colors and font sizes to really see changes, but make sure to change it back before we continue.
 
-<SCRIPT></SCRIPT>
+## <SCRIPT></SCRIPT>
 
 We’ll come back to this section later, all we need to know right now is that this is where we will create functions, which allow our page to do things like pop up boxes and refresh pages.	
 
 
-<BODY></BODY>
+## <BODY></BODY>
 
 
 5. Definitions!
@@ -83,7 +83,7 @@ We’ll need to keep in mind these three things:
 * Refer to the completed tutorial for code
 * For the About Me box, be creative with it! Change font types, font colors, sizes, and add any information you would like in here. DON’T PUT YOUR ADDRESS ON HERE AS IT IS GOING ON GITHUB!!
 
-<SCRIPT></SCRIPT>
+## <SCRIPT></SCRIPT>
 
 Now we can come back to these tags. We’re gonna give the buttons “Add Friend” and “Message” actions, so that when you click them they do stuff!
 * Refer to completed code tutorial here  
