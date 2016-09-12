@@ -1,5 +1,5 @@
 # Coding Workshop Wiki
 
-[Facebook Tutorial](https://github.com/Sespino1/Coding-Workshop/wiki/Facebook-Tutorial/_edit)
+[Facebook Tutorial](https://github.com/Sespino1/Coding-Workshop/wiki/Facebook-Tutorial)
 
 Mobile Development Tutorial
