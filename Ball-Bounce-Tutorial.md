@@ -45,6 +45,9 @@ _Program the behavior of your app by putting blocks together in the App Inventor
 2. In the left-side “Blocks” pane, select the Ball you created. In the Viewer pane, you will see the Ball’s blocks. 
 3. Create an event when a user makes a gesture with their finger to “fling” the Ball: drag-and-drop block when Ball1.Flung from the blocks, and onto your right-side workspace.  
 4. Set the Ball’s heading and speed: drag-and-drop setter blocks, **set Ball1.Heading** and **set Ball1.Speed** onto your workspace.   
+5. Snap together the event handler block with the two setter blocks.  
+6. Set the Ball’s speed to be the same as the fling’s speed: hover over “speed” in the event handler. Drag-and-drop block **get speed**, and plug it into **set Ball1.Speed**.  
+7. Similarly to above, set the Ball’s heading to be the same as the fling’s heading.  
 
 Notes:
 
@@ -52,13 +55,7 @@ Notes:
 * Purple blocks are command blocks that are placed in the body of event handlers. A command is a block that specifies an action when the event is triggered.    
 * Green blocks are setter blocks that are commands that change the value associated with the property.   
 
-Note:
-
 When a fling gesture is made on the Ball, the “heading” property (0-360 degrees) returns the Ball's heading of the fling in degrees above the positive x-axis. Zero degrees is toward the right of the screen; 90 degrees is toward the top of the screen.
-
-5. Snap together the event handler block with the two setter blocks.  
-6. Set the Ball’s speed to be the same as the fling’s speed: hover over “speed” in the event handler. Drag-and-drop block **get speed**, and plug it into **set Ball1.Speed**.  
-7. Similarly to above, set the Ball’s heading to be the same as the fling’s heading.  
 
 ## Ball Bounce Programming Part 2 of 2 (Bouncing Off Edges)
 _Up until this point, flinging your ball across the screen results in the ball getting stuck on the side. To make the ball bounce off the edge of the screen, we can program a new event._  
