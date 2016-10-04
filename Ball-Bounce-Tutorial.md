@@ -27,7 +27,7 @@ _Using the emulator requires the program called “aiStarter” which permits th
 # Ball Bounce Game App
 _In this game app, you will make a Ball bounce around on the screen._
 
-# ## Ball Bounce Setup
+# Ball Bounce Setup
 _To preview what your app’s screen (or user interface) will look like, you need to click and drag components onto the Viewer pane in the middle of the App Inventor Designer. You can change the properties of a component such as color, size, and behavior._  
 10 minutes  
 
