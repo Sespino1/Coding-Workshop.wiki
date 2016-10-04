@@ -68,10 +68,10 @@ _Up until this point, flinging your ball across the screen results in the ball g
 
 ## If you have extra time, experiment with your new game app!
 
-_**Change the color of the ball based on how fast it is moving or which edge it reaches  
+_**Change the color of the ball based on how fast it is moving or which edge it reaches**_
  
-Scale the speed of the ball so that it slows down and stops after it gets flung  
+_**Scale the speed of the ball so that it slows down and stops after it gets flung**_
 
-Give the ball obstacles or targets to hit  
+_**Give the ball obstacles or targets to hit**_
 
-Introduce a paddle for intercepting the ball, like a Pong game**_ 
+_**Introduce a paddle for intercepting the ball, like a Pong game**_ 
