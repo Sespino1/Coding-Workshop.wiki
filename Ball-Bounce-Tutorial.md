@@ -6,7 +6,7 @@ _You can set up App Inventor and start building apps in minutes. The Designer an
 *[Click here](http://appinventor.mit.edu/explore/ai2/setup-device-wifi.html) to set up live testing with an Android device at home, following today’s workshop
 
 ## App Inventor Setup Part 1 of 2 (Installing the Emulator):
-_In this workshop, we will test our apps in real-time using an onscreen emulator on our desktop computers. _
+_In this workshop, we will test our apps in real-time using an onscreen emulator on our desktop computers._
 5 minutes
 1) Open Chrome or Firefox as your web browser. *App Inventor 2 does not work with Internet Explorer
 2) Click here to download the installer.
