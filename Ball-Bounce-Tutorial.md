@@ -8,10 +8,10 @@ _**[Click here](http://appinventor.mit.edu/explore/get-started.html) for the dir
 _In this workshop, we will test our apps in real-time using an onscreen emulator on our desktop computers._  
 5 minutes  
 
-1. Open Chrome or Firefox as your web browser. ***App Inventor 2 does not work with Internet Explorer  **
+1. Open Chrome or Firefox as your web browser. _**App Inventor 2 does not work with Internet Explorer**_
 2. [Click here](http://appinv.us/aisetup_windows) to download the installer.  
 3. Open the downloaded file “MIT_Appinventor_Tools_2.3.0” (~80 MB) from the folder “Downloads.”  
-4. Click through the directions of the installer. ***When prompted, choose to make the software available to just yourself, and select “Only for me (User).” Select the “Desktop Icon” checkbox when choosing components  **
+4. Click through the directions of the installer. _**When prompted, choose to make the software available to just yourself, and select “Only for me (User).” Select the “Desktop Icon” checkbox when choosing components**_
 
 ## App Inventor Setup Part 2 of 2 (Connecting the Emulator to App Inventor):
 _Using the emulator requires the program called “aiStarter” which permits the web browser to communicate with the emulator._  
