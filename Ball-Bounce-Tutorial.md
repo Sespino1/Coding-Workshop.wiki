@@ -48,7 +48,7 @@ _Program the behavior of your app by putting blocks together in the App Inventor
 
 1. Open the “Blocks Editor” by selecting the “Blocks” tab in the upper-right corner of the Designer.  
 2. In the left-side “Blocks” pane, select the Ball you created. In the Viewer pane, you will see the Ball’s blocks. 
-3. Create an event when a user makes a gesture with their finger to “fling” the Ball: drag-and-drop block when Ball1.Flung from the blocks, and onto your right-side workspace. _**When a fling gesture is made on the Ball, the “heading” property (0-360 degrees) returns the Ball's heading of the fling in degrees above the positive x-axis. Zero degrees is toward the right of the screen; 90 degrees is toward the top of the screen.**_
+3. Create an event when a user makes a gesture with their finger to “fling” the Ball: drag-and-drop block when Ball1.Flung from the blocks, and onto your right-side workspace. _**When a fling gesture is made on the Ball, the “heading” property (0-360 degrees) returns the Ball's heading of the fling in degrees above the positive x-axis. Zero degrees is toward the right of the screen; 90 degrees is toward the top of the screen**_
 4. Set the Ball’s heading and speed: drag-and-drop setter blocks, **set Ball1.Heading** and **set Ball1.Speed** onto your workspace.   
 5. Snap together the event handler block with the two setter blocks.  
 6. Set the Ball’s speed to be the same as the fling’s speed: hover over “speed” in the event handler. Drag-and-drop block **get speed**, and plug it into **set Ball1.Speed**.  
