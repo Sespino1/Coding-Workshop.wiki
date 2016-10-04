@@ -1,4 +1,4 @@
-### MIT App Inventor 2 Setup
+# ### MIT App Inventor 2 Setup
 You can set up App Inventor and start building apps in minutes. The Designer and Blocks Editor run completely in the browser (aka the cloud).
 *Click here for the direct link to the MIT App Inventor 2 Setup, but you can complete the entire setup using our instructions
 *Click here to set up live testing with an Android device at home, following today’s workshop
@@ -24,7 +24,7 @@ Using the emulator requires the program called “aiStarter” which permits the
 ### Ball Bounce Game App
 In this game app, you will make a Ball bounce around on the screen.
 
-## Ball Bounce Setup
+# ## Ball Bounce Setup
 To preview what your app’s screen (or user interface) will look like, you need to click and drag components onto the Viewer pane in the middle of the App Inventor Designer. You can change the properties of a component such as color, size, and behavior.
 10 minutes
 1) Click here to open your Ball_Bounce project, if you closed App Inventor. The environment you see first on your screen is called the “App Inventor Designer.”
