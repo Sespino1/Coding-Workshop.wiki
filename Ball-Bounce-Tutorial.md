@@ -9,7 +9,7 @@ _In this workshop, we will test our apps in real-time using an onscreen emulator
 5 minutes  
 
 1. Open Chrome or Firefox as your web browser. *App Inventor 2 does not work with Internet Explorer  
-2. Click here to download the installer.  
+2. [Click here](http://appinv.us/aisetup_windows) to download the installer.  
 3. Open the downloaded file “MIT_Appinventor_Tools_2.3.0” (~80 MB) from the folder “Downloads.”  
 4. Click through the directions of the installer. *When prompted, choose to make the software available to just yourself, and select “Only for me (User).” Select the “Desktop Icon” checkbox when choosing components  
 
@@ -19,7 +19,7 @@ _Using the emulator requires the program called “aiStarter” which permits th
 
 1. Open the program “aiStarter” from your Desktop.  
 2. Sign into your individual Google Account provided to you.  
-3. Click here to open App Inventor. Allow the program to access your Google Account.  
+3. [Click here](http://ai2.appinventor.mit.edu/) to open App Inventor. Allow the program to access your Google Account.  
 4. In App Inventor, create a new project: Projects > Start New Project, and name your project Ball_Bounce.  
 5. In App Inventor, connect your project to the emulator: Connect > Emulator, and wait for the emulator to start up. This may take several minutes.   
 6. When a window resembling a phone screen appears, do not exit but instead minimize any extra black windows. *As a first-time user, you will be asked to update the emulator. Click OK to complete the update. When the update finishes, click “DONE” (not “OPEN”)  
@@ -31,7 +31,7 @@ _In this game app, you will make a Ball bounce around on the screen._
 _To preview what your app’s screen (or user interface) will look like, you need to click and drag components onto the Viewer pane in the middle of the App Inventor Designer. You can change the properties of a component such as color, size, and behavior._  
 10 minutes  
 
-1. Click here to open your Ball_Bounce project, if you closed App Inventor. The environment you see first on your screen is called the “App Inventor Designer.”  
+1. [Click here](http://ai2.appinventor.mit.edu/) to open your Ball_Bounce project, if you closed App Inventor. The environment you see first on your screen is called the “App Inventor Designer.”  
 2. From the left-side “Palette” pane, drag out a Canvas: Drawing and Animation > Canvas, and drop it onto the screen featured in the middle “Viewer” pane.  
 3. In the right-side “Properties” pane, turn off the “Scrollable” setting by unchecking the box.   
 4. In the “Components” pane, select the Canvas you created. Properties pane will change. Click the “Height” setting, and set the Height property to “Fill parent,” and click OK. Repeat for the “Width” setting.  
