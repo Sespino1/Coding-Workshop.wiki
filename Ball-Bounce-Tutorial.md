@@ -6,7 +6,8 @@ _**[Click here](http://appinventor.mit.edu/explore/get-started.html) for the dir
 _**[Click here](http://appinventor.mit.edu/explore/ai2/setup-device-wifi.html) to set up live testing with an Android device at home, following today’s workshop**_
 
 ## App Inventor Setup Part 1 of 2 (Installing the Emulator):
-_In this workshop, we will test our apps in real-time using an onscreen emulator on our desktop computers._  
+_In this workshop, we will test our apps in real-time using an onscreen emulator on our desktop computers._ 
+ 
 5 minutes  
 
 1. Open Chrome or Firefox as your web browser. _**App Inventor 2 does not work with Internet Explorer**_
@@ -16,6 +17,7 @@ _In this workshop, we will test our apps in real-time using an onscreen emulator
 
 ## App Inventor Setup Part 2 of 2 (Connecting the Emulator to App Inventor):
 _Using the emulator requires the program called “aiStarter” which permits the web browser to communicate with the emulator._  
+
 10 minutes  
 
 1. Open the program “aiStarter” from your Desktop.  
@@ -30,6 +32,7 @@ _In this game app, you will make a Ball bounce around on the screen._
 
 ## Ball Bounce Setup
 _To preview what your app’s screen (or user interface) will look like, you need to click and drag components onto the Viewer pane in the middle of the App Inventor Designer. You can change the properties of a component such as color, size, and behavior._  
+
 10 minutes  
 
 1. [Click here](http://ai2.appinventor.mit.edu/) to open your Ball_Bounce project, if you closed App Inventor. The environment you see first on your screen is called the “App Inventor Designer.”  
@@ -40,6 +43,7 @@ _To preview what your app’s screen (or user interface) will look like, you nee
 
 ## Ball Bounce Programming Part 1 of 2 (Speed and Heading)
 _Program the behavior of your app by putting blocks together in the App Inventor Blocks Editor._ ***Remember that you have a live connection between your development environment, App Inventor, and your emulator. Test while you build!  ** 
+
 15 minutes  
 
 1. Open the “Blocks Editor” by selecting the “Blocks” tab in the upper-right corner of the Designer.  
@@ -58,6 +62,7 @@ Notes:
 
 ## Ball Bounce Programming Part 2 of 2 (Bouncing Off Edges)
 _Up until this point, flinging your ball across the screen results in the ball getting stuck on the side. To make the ball bounce off the edge of the screen, we can program a new event._  
+
 5 minutes  
 
 1. In the Blocks pane, select the Ball you created.  
