@@ -67,7 +67,11 @@ _Up until this point, flinging your ball across the screen results in the ball g
 6. Congratulations! You’ve completed the Ball Bounce game app! When you fling the ball, it should bounce off the edges of the Canvas.  
 
 ## If you have extra time, experiment with your new game app!
-*Change the color of the ball based on how fast it is moving or which edge it reaches  
-*Scale the speed of the ball so that it slows down and stops after it gets flung  
-*Give the ball obstacles or targets to hit  
-*Introduce a paddle for intercepting the ball, like a Pong game  
+
+_**Change the color of the ball based on how fast it is moving or which edge it reaches  
+ 
+Scale the speed of the ball so that it slows down and stops after it gets flung  
+
+Give the ball obstacles or targets to hit  
+
+Introduce a paddle for intercepting the ball, like a Pong game**_ 
