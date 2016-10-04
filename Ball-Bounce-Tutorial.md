@@ -22,7 +22,7 @@ _Using the emulator requires the program called “aiStarter” which permits th
 3. [Click here](http://ai2.appinventor.mit.edu/) to open App Inventor. Allow the program to access your Google Account.  
 4. In App Inventor, create a new project: Projects > Start New Project, and name your project Ball_Bounce.  
 5. In App Inventor, connect your project to the emulator: Connect > Emulator, and wait for the emulator to start up. This may take several minutes.   
-6. When a window resembling a phone screen appears, do not exit but instead minimize any extra black windows. ***As a first-time user, you will be asked to update the emulator. Click OK to complete the update. When the update finishes, click “DONE” (not “OPEN”)  **
+6. When a window resembling a phone screen appears, do not exit but instead minimize any extra black windows. _**As a first-time user, you will be asked to update the emulator. Click OK to complete the update. When the update finishes, click “DONE” (not “OPEN”)**_
 
 # Ball Bounce Game App
 _In this game app, you will make a Ball bounce around on the screen._
@@ -35,7 +35,7 @@ _To preview what your app’s screen (or user interface) will look like, you nee
 2. From the left-side “Palette” pane, drag out a Canvas: Drawing and Animation > Canvas, and drop it onto the screen featured in the middle “Viewer” pane.  
 3. In the right-side “Properties” pane, turn off the “Scrollable” setting by unchecking the box.   
 4. In the “Components” pane, select the Canvas you created. Properties pane will change. Click the “Height” setting, and set the Height property to “Fill parent,” and click OK. Repeat for the “Width” setting.  
-5. From the Palette pane, drag out a Ball: Drawing and Animation > Ball, and drop it onto your Canvas. Change the Ball’s size by altering the “Radius” setting in the Properties pane. ***We suggest starting with Radius 15  **
+5. From the Palette pane, drag out a Ball: Drawing and Animation > Ball, and drop it onto your Canvas. Change the Ball’s size by altering the “Radius” setting in the Properties pane. _**We suggest starting with Radius 15**_
 
 ## Ball Bounce Programming Part 1 of 2 (Speed and Heading)
 _Program the behavior of your app by putting blocks together in the App Inventor Blocks Editor._ ***Remember that you have a live connection between your development environment, App Inventor, and your emulator. Test while you build!  ** 
@@ -43,7 +43,7 @@ _Program the behavior of your app by putting blocks together in the App Inventor
 
 1. Open the “Blocks Editor” by selecting the “Blocks” tab in the upper-right corner of the Designer.  
 2. In the left-side “Blocks” pane, select the Ball you created. In the Viewer pane, you will see the Ball’s blocks. 
-3. Create an event when a user makes a gesture with their finger to “fling” the Ball: drag-and-drop block when Ball1.Flung from the blocks, and onto your right-side workspace. ***When a fling gesture is made on the Ball, the “heading” property (0-360 degrees) returns the Ball's heading of the fling in degrees above the positive x-axis. Zero degrees is toward the right of the screen; 90 degrees is toward the top of the screen.**  
+3. Create an event when a user makes a gesture with their finger to “fling” the Ball: drag-and-drop block when Ball1.Flung from the blocks, and onto your right-side workspace. _**When a fling gesture is made on the Ball, the “heading” property (0-360 degrees) returns the Ball's heading of the fling in degrees above the positive x-axis. Zero degrees is toward the right of the screen; 90 degrees is toward the top of the screen.**_
 4. Set the Ball’s heading and speed: drag-and-drop setter blocks, **set Ball1.Heading** and **set Ball1.Speed** onto your workspace.   
 5. Snap together the event handler block with the two setter blocks.  
 6. Set the Ball’s speed to be the same as the fling’s speed: hover over “speed” in the event handler. Drag-and-drop block **get speed**, and plug it into **set Ball1.Speed**.  
