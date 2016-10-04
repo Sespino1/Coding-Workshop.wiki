@@ -76,7 +76,7 @@ _Up until this point, flinging your ball across the screen results in the ball g
 5. Add the edge value for the bounce method: hover over “edge” in the event handler. Drag-and-drop block **get edge**, and plug it into call **Ball1.Bounce**.  
 6. Congratulations! You’ve completed the Ball Bounce game app! When you fling the ball, it should bounce off the edges of the Canvas.  
 
-## If you have extra time, experiment with your new game app!
+# If you have extra time, experiment with your new game app!
 
 _**Change the color of the ball based on how fast it is moving or which edge it reaches**_
  
