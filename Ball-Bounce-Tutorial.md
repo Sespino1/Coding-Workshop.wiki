@@ -17,7 +17,7 @@ _In this workshop, we will test our apps in real-time using an onscreen emulator
 4. Click through the directions of the installer. _**When prompted, choose to make the software available to just yourself, and select “Only for me (User).” Select the “Desktop Icon” checkbox when choosing components**_
 
 ## App Inventor Setup Part 2 of 2 
-## _Connecting the Emulator to App Inventor_
+## _Connecting App Inventor to the Emulator_
 _Using the emulator requires the program called “aiStarter” which permits the web browser to communicate with the emulator._  
 
 10 minutes  
