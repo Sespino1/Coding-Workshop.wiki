@@ -16,7 +16,8 @@ _In this workshop, we will test our apps in real-time using an onscreen emulator
 3. Open the downloaded file “MIT_Appinventor_Tools_2.3.0” (~80 MB) from the folder “Downloads.”  
 4. Click through the directions of the installer. _**When prompted, choose to make the software available to just yourself, and select “Only for me (User).” Select the “Desktop Icon” checkbox when choosing components**_
 
-## App Inventor Setup Part 2 of 2 (Connecting the Emulator to App Inventor):
+## App Inventor Setup Part 2 of 2 
+## _Connecting the Emulator to App Inventor_
 _Using the emulator requires the program called “aiStarter” which permits the web browser to communicate with the emulator._  
 
 10 minutes  
@@ -42,7 +43,8 @@ _To preview what your app’s screen (or user interface) will look like, you nee
 4. In the “Components” pane, select the Canvas you created. Properties pane will change. Click the “Height” setting, and set the Height property to “Fill parent,” and click OK. Repeat for the “Width” setting.  
 5. From the Palette pane, drag out a Ball: Drawing and Animation > Ball, and drop it onto your Canvas. Change the Ball’s size by altering the “Radius” setting in the Properties pane. _**We suggest starting with Radius 15**_
 
-## Ball Bounce Programming Part 1 of 2 (Speed and Heading)
+## Ball Bounce Programming Part 1 of 2 
+## _Speed and Heading_
 _Program the behavior of your app by putting blocks together in the App Inventor Blocks Editor._ ***Remember that you have a live connection between your development environment, App Inventor, and your emulator. Test while you build!  ** 
 
 15 minutes  
@@ -61,7 +63,8 @@ Notes:
 * **Purple blocks** are **command blocks** that are placed in the body of event handlers. A command is a block that specifies an action when the event is triggered.    
 * **Green blocks** are **setter blocks** that are commands that change the value associated with the property.   
 
-## Ball Bounce Programming Part 2 of 2 (Bouncing Off Edges)
+## Ball Bounce Programming Part 2 of 2 
+## _Bouncing Off Edges_
 _Up until this point, flinging your ball across the screen results in the ball getting stuck on the side. To make the ball bounce off the edge of the screen, we can program a new event._  
 
 5 minutes  
