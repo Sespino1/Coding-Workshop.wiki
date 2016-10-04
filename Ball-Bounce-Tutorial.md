@@ -7,6 +7,7 @@ _You can set up App Inventor and start building apps in minutes. The Designer an
 ## App Inventor Setup Part 1 of 2 (Installing the Emulator):
 _In this workshop, we will test our apps in real-time using an onscreen emulator on our desktop computers._  
 5 minutes  
+
 1) Open Chrome or Firefox as your web browser. *App Inventor 2 does not work with Internet Explorer  
 2) Click here to download the installer.  
 3) Open the downloaded file “MIT_Appinventor_Tools_2.3.0” (~80 MB) from the folder “Downloads.”  
@@ -15,6 +16,7 @@ _In this workshop, we will test our apps in real-time using an onscreen emulator
 ## App Inventor Setup Part 2 of 2 (Connecting the Emulator to App Inventor):
 _Using the emulator requires the program called “aiStarter” which permits the web browser to communicate with the emulator._  
 10 minutes  
+
 1) Open the program “aiStarter” from your Desktop.  
 2) Sign into your individual Google Account provided to you.  
 3) Click here to open App Inventor. Allow the program to access your Google Account.  
@@ -28,6 +30,7 @@ _In this game app, you will make a Ball bounce around on the screen._
 # ## Ball Bounce Setup
 _To preview what your app’s screen (or user interface) will look like, you need to click and drag components onto the Viewer pane in the middle of the App Inventor Designer. You can change the properties of a component such as color, size, and behavior._  
 10 minutes  
+
 1) Click here to open your Ball_Bounce project, if you closed App Inventor. The environment you see first on your screen is called the “App Inventor Designer.”  
 2) From the left-side “Palette” pane, drag out a Canvas: Drawing and Animation > Canvas, and drop it onto the screen featured in the middle “Viewer” pane.  
 3) In the right-side “Properties” pane, turn off the “Scrollable” setting by unchecking the box.   
@@ -37,6 +40,7 @@ _To preview what your app’s screen (or user interface) will look like, you nee
 ## Ball Bounce Programming Part 1 of 2 (Speed and Heading)
 _Program the behavior of your app by putting blocks together in the App Inventor Blocks Editor._ *Remember that you have a live connection between your development environment, App Inventor, and your emulator. Test while you build!   
 15 minutes  
+
 1) Open the “Blocks Editor” by selecting the “Blocks” tab in the upper-right corner of the Designer.  
 2) In the left-side “Blocks” pane, select the Ball you created. In the Viewer pane, you will see the Ball’s blocks.   
 
