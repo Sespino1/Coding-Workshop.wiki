@@ -5,7 +5,8 @@ _**[Click here](http://appinventor.mit.edu/explore/get-started.html) for the dir
 
 _**[Click here](http://appinventor.mit.edu/explore/ai2/setup-device-wifi.html) to set up live testing with an Android device at home, following today’s workshop**_
 
-## App Inventor Setup Part 1 of 2 (Installing the Emulator):
+## App Inventor Setup Part 1 of 2 
+## _Installing the Emulator_
 _In this workshop, we will test our apps in real-time using an onscreen emulator on our desktop computers._ 
  
 5 minutes  
