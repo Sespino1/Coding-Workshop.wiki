@@ -56,7 +56,7 @@ _Program the behavior of your app by putting blocks together in the App Inventor
 
 Notes:
 
-*** Mustard yellow blocks** are **event handler blocks** that specify how the phone should respond to certain events. Event handler blocks always use the word “when.”     
+* **Mustard yellow blocks** are **event handler blocks** that specify how the phone should respond to certain events. Event handler blocks always use the word “when.”     
 * **Purple blocks** are **command blocks** that are placed in the body of event handlers. A command is a block that specifies an action when the event is triggered.    
 * **Green blocks** are **setter blocks** that are commands that change the value associated with the property.   
 
