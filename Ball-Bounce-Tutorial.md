@@ -3,7 +3,7 @@ You can set up App Inventor and start building apps in minutes. The Designer and
 *Click here for the direct link to the MIT App Inventor 2 Setup, but you can complete the entire setup using our instructions
 *Click here to set up live testing with an Android device at home, following today’s workshop
 
-App Inventor Setup Part 1 of 2 (Installing the Emulator):
+## App Inventor Setup Part 1 of 2 (Installing the Emulator):
 In this workshop, we will test our apps in real-time using an onscreen emulator on our desktop computers. 
 5 minutes
 1) Open Chrome or Firefox as your web browser. *App Inventor 2 does not work with Internet Explorer
@@ -11,7 +11,7 @@ In this workshop, we will test our apps in real-time using an onscreen emulator 
 3) Open the downloaded file “MIT_Appinventor_Tools_2.3.0” (~80 MB) from the folder “Downloads.”
 4) Click through the directions of the installer. *When prompted, choose to make the software available to just yourself, and select “Only for me (User).” Select the “Desktop Icon” checkbox when choosing components
 
-App Inventor Setup Part 2 of 2 (Connecting the Emulator to App Inventor):
+## App Inventor Setup Part 2 of 2 (Connecting the Emulator to App Inventor):
 Using the emulator requires the program called “aiStarter” which permits the web browser to communicate with the emulator.
 10 minutes 
 1) Open the program “aiStarter” from your Desktop.
@@ -20,10 +20,11 @@ Using the emulator requires the program called “aiStarter” which permits the
 4) In App Inventor, create a new project: Projects > Start New Project, and name your project Ball_Bounce.
 5) In App Inventor, connect your project to the emulator: Connect > Emulator, and wait for the emulator to start up. This may take several minutes. 
 6) When a window resembling a phone screen appears, do not exit but instead minimize any extra black windows. *As a first-time user, you will be asked to update the emulator. Click OK to complete the update. When the update finishes, click “DONE” (not “OPEN”)
-Ball Bounce Game App
+
+### Ball Bounce Game App
 In this game app, you will make a Ball bounce around on the screen.
 
-Ball Bounce Setup
+## Ball Bounce Setup
 To preview what your app’s screen (or user interface) will look like, you need to click and drag components onto the Viewer pane in the middle of the App Inventor Designer. You can change the properties of a component such as color, size, and behavior.
 10 minutes
 1) Click here to open your Ball_Bounce project, if you closed App Inventor. The environment you see first on your screen is called the “App Inventor Designer.”
@@ -32,7 +33,7 @@ To preview what your app’s screen (or user interface) will look like, you need
 4) In the “Components” pane, select the Canvas you created. Properties pane will change. Click the “Height” setting, and set the Height property to “Fill parent,” and click OK. Repeat for the “Width” setting.
 5) From the Palette pane, drag out a Ball: Drawing and Animation > Ball, and drop it onto your Canvas. Change the Ball’s size by altering the “Radius” setting in the Properties pane. *We suggest starting with Radius 15
 
-Ball Bounce Programming Part 1 of 2 (Speed and Heading)
+## Ball Bounce Programming Part 1 of 2 (Speed and Heading)
 Program the behavior of your app by putting blocks together in the App Inventor Blocks Editor. *Remember that you have a live connection between your development environment, App Inventor, and your emulator. Test while you build! 
 15 minutes
 1) Open the “Blocks Editor” by selecting the “Blocks” tab in the upper-right corner of the Designer.
@@ -49,7 +50,7 @@ When a fling gesture is made on the Ball, the “heading” property (0-360 degr
 6) Set the Ball’s speed to be the same as the fling’s speed: hover over “speed” in the event handler. Drag-and-drop block get speed, and plug it into set Ball1.Speed.
 7) Similarly to above, set the Ball’s heading to be the same as the fling’s heading.
 
-Ball Bounce Programming Part 2 of 2 (Bouncing Off Edges)
+## Ball Bounce Programming Part 2 of 2 (Bouncing Off Edges)
 Up until this point, flinging your ball across the screen results in the ball getting stuck on the side. To make the ball bounce off the edge of the screen, we can program a new event.
 5 minutes
 1. In the Blocks pane, select the Ball you created.
@@ -59,7 +60,7 @@ Up until this point, flinging your ball across the screen results in the ball ge
 5. Add the edge value for the bounce method: hover over “edge” in the event handler. Drag-and-drop block get edge, and plug it into call Ball1.Bounce.
 6. Congratulations! You’ve completed the Ball Bounce game app! When you fling the ball, it should bounce off the edges of the Canvas.
 
-If you have extra time, experiment with your new game app!
+## If you have extra time, experiment with your new game app!
 *Change the color of the ball based on how fast it is moving or which edge it reaches
 *Scale the speed of the ball so that it slows down and stops after it gets flung
 *Give the ball obstacles or targets to hit
