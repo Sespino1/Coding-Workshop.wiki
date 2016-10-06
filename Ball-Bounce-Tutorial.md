@@ -16,7 +16,8 @@ _In this workshop, we will test our apps in real-time using an onscreen emulator
 5. [Click here](http://ai2.appinventor.mit.edu/) to open App Inventor in your web browser. Allow the program to access your Google Account.  
 6. In App Inventor, create a new project: Projects > Start New Project, and name your project Ball_Bounce.  
 7. In App Inventor, connect your project to the emulator: Connect > Emulator, and wait for the emulator to start up. This will take several minutes.   
-8. When a window resembling a phone screen appears, do not exit but instead minimize any extra black windows. _**As a first-time user, you will be asked to update the emulator. Click OK to complete the update. When the update finishes, click “DONE” (not “OPEN”)**_
+8. When a window resembling a phone screen appears, do not exit but instead minimize any extra black windows. _**As a first-time user, you will be asked to update the emulator ("Your Companion App is out of date"). Click "OK" to complete the update. Click "OK" to install the application. When the update finishes, click “DONE” (not “OPEN”).**_
+9. Click the application icon on the emulator's phone screen.
 
 # BALL BOUNCE GAME APP
 _In this game app, you will make a Ball bounce around on the screen._
@@ -29,7 +30,7 @@ _To preview what your app’s screen (or user interface) will look like, you nee
 1. [Click here](http://ai2.appinventor.mit.edu/) to open your Ball_Bounce project, if you closed App Inventor. The environment you see first on your screen is called the “App Inventor Designer.”  
 2. From the left-side “Palette” pane, drag out a Canvas: Drawing and Animation > Canvas, and drop it onto the screen featured in the middle “Viewer” pane.  
 3. In the right-side “Properties” pane, turn off the “Scrollable” setting by unchecking the box.   
-4. In the “Components” pane, select the Canvas you created. Properties pane will change. Click the “Height” setting, and set the Height property to “Fill parent,” and click OK. Repeat for the “Width” setting.  
+4. In the “Components” pane, select the Canvas you created. Properties pane will change. Click the “Height” setting, and set the Height property to “Fill parent,” and click "OK." Repeat for the “Width” setting.  
 5. From the Palette pane, drag out a Ball: Drawing and Animation > Ball, and drop it onto your Canvas. Change the Ball’s size by altering the “Radius” setting in the Properties pane. _**We suggest starting with Radius 15**_
 
 ## Ball Bounce Programming Part 1 of 2 
