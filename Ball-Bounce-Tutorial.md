@@ -18,6 +18,7 @@ _In this workshop, we will test our apps in real-time using an onscreen emulator
 7. In App Inventor, connect your project to the emulator: Connect > Emulator, and wait for the emulator to start up. This will take several minutes.   
 8. When a window resembling a phone screen appears, do not exit but instead minimize any extra black windows. _**As a first-time user, you will be asked to update the emulator ("Your Companion App is out of date"). Click "OK" to complete the update. Click "OK" to install the application. When the update finishes, click “DONE” (not “OPEN”).**_
 9. Click the application icon on the emulator's phone screen.
+10. In App Inventor, re-connect your project to the emulator: Connect > Emulator, and wait for the emulator to start up. This will take less than a minute.
 
 # BALL BOUNCE GAME APP
 _In this game app, you will make a Ball bounce around on the screen._
