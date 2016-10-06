@@ -36,7 +36,7 @@ _To preview what your app’s screen (or user interface) will look like, you nee
 
 ## Ball Bounce Programming Part 1 of 2 
 ## _Speed and Heading_
-_Program the behavior of your app by putting blocks together in the App Inventor Blocks Editor._ _**Remember that you have a live connection between your development environment, App Inventor, and your emulator. Test while you build!**_
+_Program the behavior of your app by putting blocks together in the App Inventor Blocks Editor._ _**Remember that you have a live connection between your development environment App Inventor, and your emulator. Test while you build!**_
 
 15 minutes  
 
