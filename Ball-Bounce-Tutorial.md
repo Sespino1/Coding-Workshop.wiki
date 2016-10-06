@@ -3,29 +3,20 @@ _You can set up App Inventor and start building apps in minutes. The Designer an
 
 _**To set up at home following today's workshop, [click here](http://appinventor.mit.edu/explore/get-started.html) for the direct link to the complete MIT App Inventor 2 Setup, and [click here](http://appinventor.mit.edu/explore/ai2/setup-device-wifi.html) to set up live testing with an Android device**_
 
-## App Inventor Setup Part 1 of 2 
-## _Installing the Emulator_
-_In this workshop, we will test our apps in real-time using an onscreen emulator on our desktop computers._ 
+## App Inventor Setup 
+## _Connecting App Inventor to the Emulator_
+_In this workshop, we will test our apps in real-time using an onscreen emulator on our desktop computers. Using the emulator requires the program called “aiStarter” which permits the web browser to communicate with the emulator._  
  
-5 minutes  
+10 minutes
 
 1. Open Chrome or Firefox as your web browser. _**App Inventor 2 does not work with Internet Explorer**_
-2. [Click here](http://appinv.us/aisetup_windows) to download the installer.  
-3. Open the downloaded file “MIT_Appinventor_Tools_2.3.0” (~80 MB) from the folder “Downloads.”  
-4. Click through the directions of the installer. _**When prompted, choose to make the software available to just yourself, and select “Only for me (User).” Select the “Desktop Icon” checkbox when choosing components**_
-
-## App Inventor Setup Part 2 of 2 
-## _Connecting App Inventor to the Emulator_
-_Using the emulator requires the program called “aiStarter” which permits the web browser to communicate with the emulator._  
-
-10 minutes  
-
-1. Open the program “aiStarter” from your Desktop.  
-2. Sign into your individual Google Account provided to you.  
-3. [Click here](http://ai2.appinventor.mit.edu/) to open App Inventor. Allow the program to access your Google Account.  
-4. In App Inventor, create a new project: Projects > Start New Project, and name your project Ball_Bounce.  
-5. In App Inventor, connect your project to the emulator: Connect > Emulator, and wait for the emulator to start up. This may take several minutes.   
-6. When a window resembling a phone screen appears, do not exit but instead minimize any extra black windows. _**As a first-time user, you will be asked to update the emulator. Click OK to complete the update. When the update finishes, click “DONE” (not “OPEN”)**_
+2. Open the folder, MIT App Inventor Tools: Start Menu > All Apps > M > MIT App Inventor Tools
+3. Open the program "aiStarter."
+4. Sign into your individual Google Account provided to you.  
+5. [Click here](http://ai2.appinventor.mit.edu/) to open App Inventor. Allow the program to access your Google Account.  
+6. In App Inventor, create a new project: Projects > Start New Project, and name your project Ball_Bounce.  
+7. In App Inventor, connect your project to the emulator: Connect > Emulator, and wait for the emulator to start up. This may take several minutes.   
+8. When a window resembling a phone screen appears, do not exit but instead minimize any extra black windows. _**As a first-time user, you will be asked to update the emulator. Click OK to complete the update. When the update finishes, click “DONE” (not “OPEN”)**_
 
 # BALL BOUNCE GAME APP
 _In this game app, you will make a Ball bounce around on the screen._
