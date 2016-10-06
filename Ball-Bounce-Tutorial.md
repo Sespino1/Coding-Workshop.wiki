@@ -13,7 +13,7 @@ _In this workshop, we will test our apps in real-time using an onscreen emulator
 2. Open the folder, MIT App Inventor Tools: Start Menu > All Apps > M > MIT App Inventor Tools
 3. Open the program "aiStarter."
 4. Sign into your individual Google Account provided to you.  
-5. [Click here](http://ai2.appinventor.mit.edu/) to open App Inventor. Allow the program to access your Google Account.  
+5. [Click here](http://ai2.appinventor.mit.edu/) to open App Inventor in your web browser. Allow the program to access your Google Account.  
 6. In App Inventor, create a new project: Projects > Start New Project, and name your project Ball_Bounce.  
 7. In App Inventor, connect your project to the emulator: Connect > Emulator, and wait for the emulator to start up. This may take several minutes.   
 8. When a window resembling a phone screen appears, do not exit but instead minimize any extra black windows. _**As a first-time user, you will be asked to update the emulator. Click OK to complete the update. When the update finishes, click “DONE” (not “OPEN”)**_
