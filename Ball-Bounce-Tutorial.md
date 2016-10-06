@@ -1,7 +1,7 @@
 # MIT APP INVENTOR 2 SETUP
 _You can set up App Inventor and start building apps in minutes. The Designer and Blocks Editor run completely in the browser (aka the cloud)._
 
-_**To set up at home following today's workshop, [click here](http://appinventor.mit.edu/explore/get-started.html) for the direct link to the complete MIT App Inventor 2 Setup, and [click here](http://appinventor.mit.edu/explore/ai2/setup-device-wifi.html) to set up live testing with an Android device
+_**To set up at home following today's workshop, [click here](http://appinventor.mit.edu/explore/get-started.html) for the direct link to the complete MIT App Inventor 2 Setup, and [click here](http://appinventor.mit.edu/explore/ai2/setup-device-wifi.html) to set up live testing with an Android device**_
 
 ## App Inventor Setup Part 1 of 2 
 ## _Installing the Emulator_
