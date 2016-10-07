@@ -11,7 +11,7 @@
 
 **Tools**
 
-* Notepad++
+* JFiddle
 * Chrome Browser
 * Internet Connection
 * Please make sure these are all working/installed before the workshops!
