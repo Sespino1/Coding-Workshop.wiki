@@ -29,7 +29,7 @@ Same as above ^
 Explain what a repository is (virtual storage). You won’t actually be using Git Bash to create branches, this will be done manually for the sake of simplicity. You will download a zip of the files and work on them on your personal/local computer. At the end your will copy and paste your code into your branch. Branch name format will be [Lastname][Firstname].
 
 
-1. Open  up [JFiddle](https://jsfiddle.net/)
+Step 1: Open  up [JFiddle](https://jsfiddle.net/)
 Here is where we will put all of our code at. We won't need the header tags, so some of the code will be unnecessary while using JFiddle but would be needed when running off a local copy. Let's copy and paste our starter code into the respective boxes, and lets minimize the Javascript one.
 Lets run this code and see how it looks!
 It probably looks pretty messy right? We're going to fix that! Our code currently looks crazy because we are using pixels, so this will look different on every monitor. There is also "em", that adjusts itself to the size of the device, whether its a big screen or your smartphone, but for now, we will use "px"
@@ -38,13 +38,13 @@ It probably looks pretty messy right? We're going to fix that! Our code currentl
 
 ## <HEAD></HEAD>
 
-2. Change the title!
+Step 2: Change the title!
 
 The <title> tag is how you can choose the page’s title. This is displayed in the browser tab. Let’s change this to [STUDENT’S NAME]’s Profile. 
 
 * This part is not seen in the JFiddle version.
 
-3. Change the page icon!
+Step 3: Change the page icon!
 
 Have you ever looked at the browser tab of a page and noticed a small image next to the title? That’s what we’ll be adding! Look in the images folder and you’ll see that there’s already a Facebook icon image, with the extension .ico, this is the image you will link after the <title> tags. It doesn’t actually matter if this line of code is before or after the tag, just so long as it is in the <head> tags.
 The line of code to add this icon is as follows:
@@ -52,7 +52,7 @@ The line of code to add this icon is as follows:
 
 * This part is not seen in the JFiddle version.
 
-4. What’s that line of code before the <head> tag closes? Introducing CSS
+Step 4: What’s that line of code before the <head> tag closes? Introducing CSS
 
 The line of code should look like this: 
 <link rel=stylesheet” type=”text/css” href=”mystyle.css”> where mystyle.css is the name of the CSS file.
@@ -66,7 +66,7 @@ We’ll come back to this section later, all we need to know right now is that t
 ## <BODY></BODY>
 
 
-5. Definitions!
+Step 5: Definitions!
 
 As you can see there is already some code here so before we continue, let’s understand what this all means:
 **<br>** This means “break line”, we use it to start a new line
@@ -77,7 +77,7 @@ As you can see there is already some code here so before we continue, let’s un
 
 **&nbsp** This means “non-breakable space”, it is the same as hitting the space bar but it is consistent. It is the same as <br> but it will not start a new line.
   
-6. Put the image links in their respective divs
+Step 6: Put the image links in their respective divs
 
 We’ll need to keep in mind these three things:
 
