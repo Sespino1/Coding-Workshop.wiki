@@ -1,8 +1,8 @@
 ### Free Learning Resources
 
-# * [Codeacademy](https://www.codeacademy.com)
-# * [Code School](https://www.codeschool.com/)
-# * [Code.org](https://www.code.org/)
+## * [Codeacademy](https://www.codeacademy.com)
+## * [Code School](https://www.codeschool.com/)
+## * [Code.org](https://www.code.org/)
 # * [Dash](https://dash.generalassemb.ly/)
 # * [Girl Develop It](https://www.girldevelopit.com/materials)
 # * [Treehouse](https://www.teamtreehouse.com/)
