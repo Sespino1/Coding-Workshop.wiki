@@ -9,5 +9,5 @@ Free Learning Resources
 
 Organizations
 
-*
-
+* [Black Girls Code](www.blackgirlscode.com/)
+* [Girls Who Code](girlswhocode.com/)
