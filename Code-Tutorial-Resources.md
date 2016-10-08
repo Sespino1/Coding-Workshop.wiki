@@ -1,16 +1,16 @@
 Free Learning Resources
 
-* [Codeacademy](http://www.codeacademy.com)
-* [Code School](www.codeschool.com/)
-* [Code.org](www.code.org/)
-* [Dash](www.dash.generalassemb.ly/)
-* [Girl Develop It](www.girldevelopit.com/materials)
-* [Treehouse](www.teamtreehouse.com/)
-* [Udacity](www.udacity.com/courses/all)
+* [Codeacademy](https://www.codeacademy.com)
+* [Code School](https://www.codeschool.com/)
+* [Code.org](https://www.code.org/)
+* [Dash](https://www.dash.generalassemb.ly/)
+* [Girl Develop It](https://www.girldevelopit.com/materials)
+* [Treehouse](https://www.teamtreehouse.com/)
+* [Udacity](https://www.udacity.com/courses/all)
 
 Organizations
 
-* [Black Girls Code](www.blackgirlscode.com/)
-* [CoderDojo](www.coderdojo.com/)
-* [Girl Develop It](www.girldevelopit.com/)
-* [Girls Who Code](www.girlswhocode.com/)
+* [Black Girls Code](https://www.blackgirlscode.com/)
+* [CoderDojo](https://www.coderdojo.com/)
+* [Girl Develop It](https://www.girldevelopit.com/)
+* [Girls Who Code](https://www.girlswhocode.com/)
