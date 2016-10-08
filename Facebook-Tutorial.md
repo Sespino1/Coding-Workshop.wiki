@@ -34,8 +34,6 @@ Here is where we will put all of our code at. We won't need the header tags, so 
 Lets run this code and see how it looks!
 It probably looks pretty messy right? We're going to fix that! Our code currently looks crazy because we are using pixels, so this will look different on every monitor. There is also "em", that adjusts itself to the size of the device, whether its a big screen or your smartphone, but for now, we will use "px"
 
-
-
 ## <HEAD></HEAD>
 
 Step 2: Change the title!
@@ -62,9 +60,7 @@ This is how we tell our HTML file where our CSS file is at. Remember, CSS is how
 
 We’ll come back to this section later, all we need to know right now is that this is where we will create functions, which allow our page to do things like pop up boxes and refresh pages.	
 
-
 ## <BODY></BODY>
-
 
 Step 5: Definitions!
 
