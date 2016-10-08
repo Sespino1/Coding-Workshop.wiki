@@ -71,7 +71,7 @@ We’ll come back to this section later, all we need to know right now is that t
 As you can see there is already some code here so before we continue, let’s understand what this all means:
 **<br>** This means “break line”, we use it to start a new line
 
-**<div>** Think of this as a division, a section that we can assign attributes to (which you will see soon). Divs are organized building blocks for websites.
+**< div >** Think of this as a division, a section that we can assign attributes to (which you will see soon). Divs are organized building blocks for websites.
 
 **id** This is one of the attributes we can give divs. An id is just what it sounds like, an identifier for the particular div we assigned it to. However, if you name a div with an id, you cannot name another div with the same id, as id’s are meant to be unique (much like your student ID number, social security number, or phone number).
 
