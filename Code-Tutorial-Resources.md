@@ -10,4 +10,6 @@ Free Learning Resources
 Organizations
 
 * [Black Girls Code](www.blackgirlscode.com/)
+* [CoderDojo](coderdojo.com/)
+* [Girl Develop It](www.girldevelopit.com/)
 * [Girls Who Code](girlswhocode.com/)
