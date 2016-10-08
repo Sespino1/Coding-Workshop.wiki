@@ -1,6 +1,6 @@
 Free Learning Resources
 
-* [Codeacademy](www.codeacademy.com)
+* [Codeacademy](http://www.codeacademy.com)
 * [Code School](www.codeschool.com/)
 * [Code.org](www.code.org/)
 * [Dash](www.dash.generalassemb.ly/)
