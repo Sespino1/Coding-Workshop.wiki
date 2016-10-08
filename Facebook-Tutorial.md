@@ -41,7 +41,7 @@ It probably looks pretty messy right? We're going to fix that! Our code currentl
 
 Step 2: Change the title!
 
-The <title> tag is how you can choose the page’s title. This is displayed in the browser tab. Let’s change this to [STUDENT’S NAME]’s Profile. 
+The < title > tag is how you can choose the page’s title. This is displayed in the browser tab. Let’s change this to [STUDENT’S NAME]’s Profile. 
 
 * This part is not seen in the JFiddle version.
 
