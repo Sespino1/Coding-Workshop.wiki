@@ -30,8 +30,11 @@ Explain what a repository is (virtual storage). You won’t actually be using Gi
 
 
 Step 1: Open  up [JFiddle](https://jsfiddle.net/)
+
 Here is where we will put all of our code at. We won't need the header tags, so some of the code will be unnecessary while using JFiddle but would be needed when running off a local copy. Let's copy and paste our starter code into the respective boxes, and lets minimize the Javascript one.
+
 Lets run this code and see how it looks!
+
 It probably looks pretty messy right? We're going to fix that! Our code currently looks crazy because we are using pixels, so this will look different on every monitor. There is also "em", that adjusts itself to the size of the device, whether its a big screen or your smartphone, but for now, we will use "px"
 
 ## <HEAD></HEAD>
