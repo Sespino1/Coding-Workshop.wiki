@@ -29,8 +29,10 @@ Same as above ^
 Explain what a repository is (virtual storage). You won’t actually be using Git Bash to create branches, this will be done manually for the sake of simplicity. You will download a zip of the files and work on them on your personal/local computer. At the end your will copy and paste your code into your branch. Branch name format will be [Lastname][Firstname].
 
 
-1. Open up Notepad++ open up the starter html file. (10 minutes)
-This should contain a basic skeleton for the Facebook page. This is the basic template for the facebook profile page. The formatting will be weird because we still need to add pictures and user content, but we’ll fill this up soon enough.
+1. Open  up [JFiddle](https://jsfiddle.net/)
+Here is where we will put all of our code at. We won't need the header tags, so some of the code will be unnecessary while using JFiddle but would be needed when running off a local copy. Let's copy and paste our starter code into the respective boxes, and lets minimize the Javascript one.
+Lets run this code and see how it looks!
+
 
 
 ## <HEAD></HEAD>
@@ -39,11 +41,15 @@ This should contain a basic skeleton for the Facebook page. This is the basic te
 
 The <title> tag is how you can choose the page’s title. This is displayed in the browser tab. Let’s change this to [STUDENT’S NAME]’s Profile. 
 
+* This part is not seen in the JFiddle version.
+
 3. Change the page icon!
 
 Have you ever looked at the browser tab of a page and noticed a small image next to the title? That’s what we’ll be adding! Look in the images folder and you’ll see that there’s already a Facebook icon image, with the extension .ico, this is the image you will link after the <title> tags. It doesn’t actually matter if this line of code is before or after the tag, just so long as it is in the <head> tags.
 The line of code to add this icon is as follows:
 	<link rel=”shortcut icon” type=”image/x-icon” href=”facebook.ico”/>	
+
+* This part is not seen in the JFiddle version.
 
 4. What’s that line of code before the <head> tag closes? Introducing CSS
 
