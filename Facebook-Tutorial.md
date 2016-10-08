@@ -80,14 +80,15 @@ As you can see there is already some code here so before we continue, let’s un
 
 We’ll need to keep in mind these three things:
 
-1. Size of the image, if the image is too big we’ll need to size it down with CSS
+1. Size of the image, if the image is too big we’ll need to size it down in HTML
 
 2. Quality of the image, if the image is too blurry it won’t display correctly.
 
-3. Make sure the images are in the “images” folder, and that the link has the correct path, which is “images/name_of_image.jpg”. Keep in mind what the image type is as well!
+3. Make sure the images are in the “images” folder, and that the link has the correct path, which is “images/name_of_image.jpg”. Keep in mind what the image type is as well! Since we are working with JFiddle, a simple URL to the image will work well, we will just have to work on sizing it down
+* You will more than likely need to play with the CSS size pixels
 * Explain what a PATH is, as it will come in handy in the future as well. A PATH is basically what the name implies, a path from your current position in a file directory to the destination file. We are starting at wherever the page.html file is at, so we need to move into the “images” folder to reach our images.
 * Refer to the completed tutorial for code
-* For the About Me box, be creative with it! Change font types, font colors, sizes, and add any information you would like in here. DON’T PUT YOUR ADDRESS ON HERE AS IT IS GOING ON GITHUB!!
+* For the About Me box, be creative with it! Change font types, font colors, sizes, and add any information you would like in here.
 
 ## <SCRIPT></SCRIPT>
 
